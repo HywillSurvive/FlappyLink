@@ -152,9 +152,9 @@ Rigidbody2D:
   m_UseFullKinematicContacts: 0
   m_UseAutoMass: 0
   m_Mass: 1
-  m_LinearDamping: 5
+  m_LinearDamping: 0
   m_AngularDamping: 0.05
-  m_GravityScale: 0.2
+  m_GravityScale: 0.3
   m_Material: {fileID: 0}
   m_IncludeLayers:
     serializedVersion: 2
@@ -298,7 +298,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f2f25ae2f179d494cbfa29e620636615, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlyingScript
-  saut: 50
+  saut: 1000
 --- !u!1 &282151271
 GameObject:
   m_ObjectHideFlags: 0
@@ -614,6 +614,70 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 359571745}
   m_CullTransparentMesh: 1
+--- !u!1001 &373406322
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2502404945312835078, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -4.81
+      objectReference: {fileID: 0}
+    - target: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_Name
+      value: Pillars
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 10.27
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 1.040415
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7267073072479021122, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 958535176}
+  m_SourcePrefab: {fileID: 100100000, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
 --- !u!1 &459344505
 GameObject:
   m_ObjectHideFlags: 0
@@ -1181,6 +1245,25 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 851729605}
   m_CullTransparentMesh: 1
+--- !u!1 &958535175 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2744458840349671594, guid: 2a50ceb7e685b46d7b080f24668db615, type: 3}
+  m_PrefabInstance: {fileID: 373406322}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &958535176
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 958535175}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 88f4308bcf37d97469bd332a7ac96cbc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarMoveScript
+  moveSpeed: 5
+  timeIsDead: 15
 --- !u!1 &975765437
 GameObject:
   m_ObjectHideFlags: 0
@@ -1418,6 +1501,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1570251902}
+  - component: {fileID: 1570251903}
   m_Layer: 0
   m_Name: PillarSpawner
   m_TagString: Untagged
@@ -1440,6 +1524,20 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1570251903
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1570251900}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40969ed9676f41f42bfb0e48149021d6, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::PillarSpawnScript
+  timer: 2
+  prefab: {fileID: 958535175}
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
@@ -1451,3 +1549,4 @@ SceneRoots:
   - {fileID: 482552694}
   - {fileID: 525482696}
   - {fileID: 282151273}
+  - {fileID: 373406322}
