@@ -3,7 +3,9 @@ using UnityEngine;
 public class PillarMoveScript : MonoBehaviour
 {
     [SerializeField] private float moveSpeed = 10f;
-    [SerializeField] private int timeIsDead = 15;
+    [SerializeField] private int timeIsDead = 5;
+    //[SerializeField] private GameObject go;
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -11,14 +13,14 @@ public class PillarMoveScript : MonoBehaviour
     }
 
     // Update is called once per frame
-    void Update()
+    void FixedUpdate()
     {
         transform.position += Vector3.left * (moveSpeed * Time.deltaTime);
-        DestroyObjectDelayed();
+        DestroyObject();
     }
-    void DestroyObjectDelayed()
+    void DestroyObject()
     {
-        // Le temps qu'il faut pour que le gameObject meurt.
+        // timeIsDead = Le temps qu'il faut pour que le gameObject meurt.
         Destroy(gameObject, timeIsDead);
     }
 }

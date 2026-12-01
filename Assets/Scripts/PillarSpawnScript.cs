@@ -12,30 +12,37 @@ public class PillarSpawnScript : MonoBehaviour
     le deuxième est un Vector3 reprenant la position à laquelle créer l’objet et 
     le dernier est un autre Vector3 reprenant cette fois-ci la rotation de l’objet.
     Basez-vous sur la position et la rotation de l’élément dans un premier temps.*/
+    
+    /*11. Créez un décalage aléatoire par rapport à la position en Y de l’élément :  
+    new Vector3(position.x, position.y, 0.0f);*/
 
     [SerializeField] private float timer = 2f;
+    [SerializeField] private float location = 10f;
     public GameObject prefab;
+    public GameObject positionRandomPillar;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        
+        //prefab = GetComponent<GameObject>();
     }
 
     // Update is called once per frame
-    void FixUpdate()
+    void FixedUpdate()
     {
         timer -= Time.deltaTime;
-        SpawnPillar();
-        if (timer < 0f)
+        
+        if (timer <= 0f)
         {
-            timer = 2f;
-            Debug.Log("Timer is good");
+            timer = Random.Range(0.7f,2f);
+            SpawnPillar();
+            //Debug.Log("Timer is good");
         }
     }
 
     void SpawnPillar()
     {
-
-        Instantiate(prefab, new Vector3(0f, 0f, 0f), Quaternion.identity);
+        Vector3 positionRandomPillar = new Vector3(location, Random.Range(-3.0f, 3.0f), 0f);
+        Debug.Log($"{positionRandomPillar}");
+        Instantiate(prefab, positionRandomPillar, Quaternion.identity);
     }
 }
