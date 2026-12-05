@@ -5,6 +5,7 @@ public class FlyingScript : MonoBehaviour
     [SerializeField] private float saut = 50f;
     private Rigidbody2D rb;
     private GameObject Link;
+    [SerializeField] private GameManagerScript gameManagerScript;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -21,13 +22,9 @@ public class FlyingScript : MonoBehaviour
             //new Vector3(0f, saut, 0f);
             //transform.position += Vector3.up * saut * Time.deltaTime;
         }
-        //LinkIsDead();
     }
-    /*void LinkIsDead()
+    private void OnCollisionEnter2D(Collision2D colliderInfo)
     {
-        if (Link.gameObject.CompareTag("Pillar"))
-        {
-            Destroy(gameObject);
-        }
-    }*/
+        gameManagerScript.EndGame();
+    }
 }

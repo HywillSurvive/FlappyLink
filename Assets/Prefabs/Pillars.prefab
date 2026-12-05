@@ -47,8 +47,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 88f4308bcf37d97469bd332a7ac96cbc, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PillarMoveScript
-  moveSpeed: 10
-  timeIsDead: 2
+  moveSpeed: 8
+  timeIsDead: 4
 --- !u!1 &4628737053226244782
 GameObject:
   m_ObjectHideFlags: 0
@@ -197,6 +197,7 @@ GameObject:
   m_Component:
   - component: {fileID: 6258077861964926045}
   - component: {fileID: 7279130052667627240}
+  - component: {fileID: 7117256123167563184}
   m_Layer: 0
   m_Name: Middle
   m_TagString: Untagged
@@ -265,6 +266,18 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 1, y: 2.732756}
   m_EdgeRadius: 0
+--- !u!114 &7117256123167563184
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7414276281052195186}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9702f7f726c189f42a2a074c8516a8bb, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::TriggerMiddlePillarScript
 --- !u!1 &7583593795648561379
 GameObject:
   m_ObjectHideFlags: 0

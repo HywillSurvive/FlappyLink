@@ -19,7 +19,7 @@ public class PillarSpawnScript : MonoBehaviour
     [SerializeField] private float timer = 2f;
     [SerializeField] private float location = 10f;
     public GameObject prefab;
-    public GameObject positionRandomPillar;
+    private GameObject positionRandomPillar;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -33,7 +33,7 @@ public class PillarSpawnScript : MonoBehaviour
         
         if (timer <= 0f)
         {
-            timer = Random.Range(0.7f,2f);
+            timer = Random.Range(0.8f,2f);
             SpawnPillar();
             //Debug.Log("Timer is good");
         }
@@ -41,8 +41,8 @@ public class PillarSpawnScript : MonoBehaviour
 
     void SpawnPillar()
     {
-        Vector3 positionRandomPillar = new Vector3(location, Random.Range(-3.0f, 3.0f), 0f);
-        Debug.Log($"{positionRandomPillar}");
+        Vector3 positionRandomPillar = new Vector3(location, Random.Range(-2.5f, 2.5f), 0f);
+        //Debug.Log($"{positionRandomPillar}");
         Instantiate(prefab, positionRandomPillar, Quaternion.identity);
     }
 }
